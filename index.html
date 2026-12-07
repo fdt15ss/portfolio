@@ -540,11 +540,21 @@
           <div>
             <div class="sec-kicker">More Projects</div>
             <h2>기타 프로젝트</h2>
-            <p>AI Agent, 컴퓨터 비전, 데이터 분석 프로젝트입니다. 카드마다 제가 맡은 범위를 적었습니다.</p>
+            <p>NPU 모델 포팅, AI Agent, 컴퓨터 비전, 데이터 분석 프로젝트입니다. 카드마다 제가 맡은 범위를 적었습니다.</p>
           </div>
         </div>
 
         <div class="more-grid">
+          <a class="mcard" href="NPU_모델_포팅_포트폴리오/포트폴리오.html">
+            <div class="mcard-media"><img src="assets/thumbs/npu-porting.webp" width="960" height="600" alt="FuriosaAI RNGD NPU 모델 포팅 포트폴리오 첫 화면: 5계열 모델, YOLO26n 38배, 91 tok/s, TP2 1.6배" loading="lazy"></div>
+            <div class="mcard-body">
+              <h3>FuriosaAI RNGD NPU 모델 포팅 <span class="badge plain">개인</span></h3>
+              <p>공식 지원 목록에 없는 Qwen LLM과 YOLO 계열 비전 모델을 RNGD 카드 1~2장에서 돌렸습니다. 직접 FP8 양자화하고 커널 버그와 2칩 NaN 원인을 찾아 고쳤으며, 결과는 CPU 기준값과 토큰 단위로 대조했습니다. Qwen3.5-9B 91 tok/s, YOLO26n 810 FPS(CPU 대비 38배).</p>
+              <ul class="chips"><li>furiosa-llm</li><li>Block FP8</li><li>텐서 병렬(TP2)</li><li>YOLO26 · D-FINE</li></ul>
+              <span class="go">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </div>
+          </a>
+
           <a class="mcard" href="QuestForge_Agent_포트폴리오/포트폴리오.html">
             <div class="mcard-media"><img src="assets/thumbs/questforge.webp" width="960" height="600" alt="QuestForge Quest Lab 화면" loading="lazy"></div>
             <div class="mcard-body">
@@ -607,6 +617,7 @@
               <li><b>로컬 · 클라우드 LLM</b><span>Ollama(A.X-4.0, Gemma), OpenAI, Gemini</span></li>
               <li><b>PyTorch</b><span>ConvNeXt, KLUE RoBERTa, Grad-CAM++</span></li>
               <li><b>컴퓨터 비전</b><span>OpenCV, MediaPipe Face Mesh, LAB 색공간 분석</span></li>
+              <li><b>NPU 추론 · 양자화</b><span>FuriosaAI RNGD(furiosa-llm), Block FP8, TP2</span></li>
             </ul>
           </div>
           <div class="stack-col">
