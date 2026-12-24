@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>임경빈 포트폴리오 · AI · 풀스택 개발</title>
-  <meta name="description" content="OCR 솔루션 웹 풀스택 실무 경험과 RAG·LLM Agent 프로젝트를 모은 임경빈의 개발 포트폴리오입니다. 대표 프로젝트: 의정이슈레이더, Pet Log.">
+  <meta name="description" content="OCR 솔루션 웹 풀스택 실무 경험과 RAG·LLM Agent 프로젝트를 모은 임경빈의 개발 포트폴리오입니다. 대표 프로젝트: 어른의 서재, 의정이슈레이더, Pet Log.">
   <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
 
   <!-- 링크 공유 미리보기 (카카오톡·슬랙 등) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="임경빈 포트폴리오 · AI · 풀스택 개발">
-  <meta property="og:description" content="대표 프로젝트 의정이슈레이더(RAG·이슈 확산 예측)와 Pet Log(AI Agent 케어 플랫폼), 그리고 금융권에 납품한 OCR 웹 실무 프로젝트.">
-  <meta property="og:image" content="assets/thumbs/council-radar.webp">
+  <meta property="og:description" content="대표 프로젝트 어른의 서재(생애 인터뷰 음성 AI), 의정이슈레이더(RAG·이슈 확산 예측), Pet Log(AI Agent 케어 플랫폼), 그리고 금융권에 납품한 OCR 웹 실무 프로젝트.">
+  <meta property="og:image" content="assets/thumbs/elders-library.webp">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5bea'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='28' font-weight='800' fill='white' text-anchor='middle'%3E임%3C/text%3E%3C/svg%3E">
 
@@ -158,7 +158,7 @@
     .hero h1 { font-size: clamp(30px, 5vw, 50px); line-height: 1.22; letter-spacing: -.035em; margin: 18px 0 16px; font-weight: 800; max-width: 860px; }
     .hero h1 em { font-style: normal; color: var(--accent); }
     .hero p.lead { font-size: clamp(16px, 2vw, 18px); color: var(--text-2); max-width: 760px; margin: 0; }
-    .hero-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 36px; max-width: 860px; }
+    .hero-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 36px; max-width: 860px; }
     .fact { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 16px 18px; }
     .fact b { display: block; font-size: 20px; letter-spacing: -.02em; }
     .fact span { font-size: 13.5px; color: var(--text-3); }
@@ -197,7 +197,7 @@
     .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13.5px; color: var(--text-3); margin: 0; padding: 0; list-style: none; }
     .meta li { display: inline-flex; align-items: center; gap: 6px; }
     .meta li + li::before { content: ""; width: 3px; height: 3px; border-radius: 50%; background: var(--border-strong); margin-right: 8px; }
-    .meta strong { color: var(--text-2); font-weight: 700; }
+    .meta strong { color: var(--text-2); font-weight: 700; white-space: nowrap; }
 
     /* ---------- 대표 프로젝트 (가로형 큰 카드) ---------- */
     .feature {
@@ -226,7 +226,8 @@
     .points li strong { color: var(--text); font-weight: 700; }
     .card-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; padding-top: 4px; }
     .card-actions .btn { height: 40px; font-size: 14px; padding: 0 16px; }
-    .feature-pet .metric b { color: var(--accent-text); }
+    .feature-elders .feature-media { background: #fdf5ec; }
+    .feature-elders .feature-media img { object-fit: contain; object-position: center; }
     @media (max-width: 920px) {
       .feature, .feature.rev { grid-template-columns: 1fr; }
       .feature.rev .feature-media { order: 0; border-left: 0; }
@@ -347,7 +348,7 @@
     <!-- ================= 히어로 ================= -->
     <section class="hero" id="top">
       <div class="wrap">
-        <span class="eyebrow">AI Agent · RAG · 풀스택 웹</span>
+        <span class="eyebrow">AI Agent · RAG · 음성 AI · 풀스택 웹</span>
         <h1>실무에서 웹 서비스를 만들어 납품했고,<br>지금은 <em>근거를 남기는 AI 시스템</em>을 만듭니다.</h1>
         <p class="lead">
           OCR 솔루션 회사에서 관리자 웹과 문서 뷰어를 풀스택으로 개발해 금융권 고객사에 납품했습니다.
@@ -356,16 +357,18 @@
         </p>
 
         <div class="hero-facts">
-          <div class="fact"><b>205만 발언 · 90만 청크</b><span>대표작 의정이슈레이더 · 17개 광역의회 회의록 RAG</span></div>
+          <div class="fact"><b>생애 인터뷰 음성 AI</b><span>어른의 서재 · 2026.12 기업 PoC · 음성 인식 평가 · 코드 리뷰 담당</span></div>
+          <div class="fact"><b>205만 발언 · 90만 청크</b><span>의정이슈레이더 · 17개 광역의회 회의록 RAG</span></div>
           <div class="fact"><b>LangGraph Agent</b><span>Pet Log · 백엔드 · AI Agent · 외부 API 담당</span></div>
           <div class="fact work"><b>2021.04 – 2022.06 실무</b><span>OCR 웹 UI 풀스택 · 2021년 금융권 고객사 납품</span></div>
         </div>
 
         <div class="hero-cta">
-          <a class="btn primary" href="의정이슈레이더_포트폴리오/포트폴리오.html">
-            대표작 의정이슈레이더 보기
+          <a class="btn primary" href="elders-library-portfolio/index.html">
+            대표작 어른의 서재 보기
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
+          <a class="btn" href="#featured">대표 프로젝트 3개 보기</a>
           <a class="btn" href="#work">실무 프로젝트 보기</a>
         </div>
       </div>
@@ -378,18 +381,59 @@
           <div>
             <div class="sec-kicker gold">Featured</div>
             <h2>대표 프로젝트</h2>
-            <p>가장 깊게 설계하고 검증한 두 프로젝트입니다.</p>
+            <p>가장 최근에 마친 기업 PoC부터, 깊게 설계하고 검증한 세 프로젝트입니다.</p>
           </div>
         </div>
 
-        <!-- 01. 의정이슈레이더 -->
-        <article class="feature">
-          <a class="feature-media" href="의정이슈레이더_포트폴리오/포트폴리오.html" aria-label="의정이슈레이더 포트폴리오 열기">
-            <img src="assets/thumbs/council-radar.webp" width="960" height="600" alt="의정이슈레이더 대시보드: 전세사기 이슈의 의회별 최초 관측 순서를 전국 지도에 표시한 화면">
+        <!-- 01. 어른의 서재 -->
+        <article class="feature feature-elders">
+          <a class="feature-media" href="elders-library-portfolio/index.html" aria-label="어른의 서재 포트폴리오 열기">
+            <img src="assets/thumbs/elders-library.webp" width="625" height="664" alt="어른의 서재 음성 인터뷰 화면: 듣고 있어요 상태와 녹음 중 표시, AI가 건넨 질문 자막">
           </a>
           <div class="feature-body">
             <div class="feature-top">
               <span class="rank">01</span>
+              <span class="badge gold">대표 프로젝트</span>
+              <span class="badge plain">유니움 기업 PoC · 3인 팀 · 2026.11.27 – 12.24</span>
+            </div>
+            <h3>어른의 서재<small>생애 인터뷰 음성 AI</small></h3>
+            <p class="summary">
+              어르신이 살아온 이야기를 목소리로 인터뷰하고, 들은 내용을 근거 발화와 함께 기억해 다음 만남의 질문을 준비하는 시제품입니다.
+              말하기 싫은 주제는 다시 묻지 않고, 위기 신호가 보이면 질문을 멈춥니다.
+            </p>
+            <ul class="meta">
+              <li><strong>내 역할</strong> 로컬 실행 환경 · 음성 인식 평가 · 프로토타입 음성 입력 · 코드 리뷰</li>
+            </ul>
+            <div class="metrics" role="list">
+              <div class="metric" role="listitem"><b>4.65%</b><span>담당 · 고른 음성 인식 모델의 문자 오류율 (낭독 382문장)</span></div>
+              <div class="metric" role="listitem"><b>19건</b><span>담당 · 최종 앱 리뷰에서 찾은 문제 (높음 6 · 중간 13)</span></div>
+              <div class="metric" role="listitem"><b>47 / 48</b><span>팀 · 기억 검색 성공 (가상 사용자 질문)</span></div>
+              <div class="metric" role="listitem"><b>1.05초</b><span>팀 · NPU 텍스트 요청 응답 중앙값 (대화 후 처리)</span></div>
+            </div>
+            <ul class="points">
+              <li><strong>음성 인식 모델 선택:</strong> Cohere·Whisper·Moonshine을 같은 채점 규칙으로 비교하고, Moonshine 출력이 잘리는 원인을 찾아 다시 측정한 뒤 Cohere Transcribe를 로컬 모델로 추가</li>
+              <li><strong>로컬 실행 환경:</strong> Colab 프로토타입을 RTX 4060 8GB 노트북으로 옮기고, 설정만 바꿔 Ollama·로컬 모델·Furiosa LLM 서버를 골라 쓰도록 연결</li>
+              <li><strong>음성 입력:</strong> 인터뷰 프로토타입에 말하기 버튼과 서버 음성 인식을 붙이고, 인식한 문장을 사용자가 확인하고 고친 뒤 보내도록 설계</li>
+              <li><strong>코드 리뷰:</strong> 테스트 495건이 통과한 최종 앱에서 재연결하면 위기 보류가 풀리는 문제 등을 찾아 재현 조건과 수정 방향을 공유</li>
+            </ul>
+            <ul class="chips" aria-label="사용 기술">
+              <li>Python · FastAPI</li><li>LangGraph</li><li>Cohere Transcribe</li><li>Whisper</li><li>Gemini Live</li><li>Qwen4 · FuriosaAI RNGD</li><li>SQLite · BM25</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn primary" href="elders-library-portfolio/index.html">포트폴리오 자세히 보기</a>
+              <a class="btn" href="elders-library-portfolio/index.html#showcase">1분 시연 영상</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02. 의정이슈레이더 -->
+        <article class="feature rev">
+          <a class="feature-media" href="의정이슈레이더_포트폴리오/포트폴리오.html" aria-label="의정이슈레이더 포트폴리오 열기">
+            <img src="assets/thumbs/council-radar.webp" width="960" height="600" alt="의정이슈레이더 대시보드: 전세사기 이슈의 의회별 최초 관측 순서를 전국 지도에 표시한 화면" loading="lazy">
+          </a>
+          <div class="feature-body">
+            <div class="feature-top">
+              <span class="rank">02</span>
               <span class="badge gold">대표 프로젝트</span>
               <span class="badge plain">국회도서관 주관 2026 DATA·AI 분석 경진대회 출품작</span>
             </div>
@@ -419,14 +463,14 @@
           </div>
         </article>
 
-        <!-- 02. Pet Log -->
-        <article class="feature rev feature-pet">
+        <!-- 03. Pet Log -->
+        <article class="feature">
           <a class="feature-media" href="Pet_Log_포트폴리오/포트폴리오.html" aria-label="Pet Log 포트폴리오 열기">
             <img src="assets/thumbs/petlog.webp" width="960" height="600" alt="Pet Log 전체 화면 구성: 홈, 기록 입력, 타임라인, 분석 리포트, 제안, 일정 화면" loading="lazy">
           </a>
           <div class="feature-body">
             <div class="feature-top">
-              <span class="rank">02</span>
+              <span class="rank">03</span>
               <span class="badge gold">대표 프로젝트</span>
               <span class="badge plain">4인 팀 · 2026.04 – 05</span>
             </div>
@@ -615,6 +659,7 @@
               <li><b>LangGraph · LangChain</b><span>Agent 파이프라인, 예비 경로</span></li>
               <li><b>RAG 검색</b><span>pgvector, BM25, RRF, BGE Reranker</span></li>
               <li><b>로컬 · 클라우드 LLM</b><span>Ollama(A.X-4.0, Gemma), OpenAI, Gemini</span></li>
+              <li><b>음성 인식</b><span>Cohere Transcribe, Whisper, 문자 오류율(CER) 평가</span></li>
               <li><b>PyTorch</b><span>ConvNeXt, KLUE RoBERTa, Grad-CAM++</span></li>
               <li><b>컴퓨터 비전</b><span>OpenCV, MediaPipe Face Mesh, LAB 색공간 분석</span></li>
               <li><b>NPU 추론 · 양자화</b><span>FuriosaAI RNGD(furiosa-llm), Block FP8, TP2</span></li>
