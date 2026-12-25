@@ -52,7 +52,7 @@ OCR 솔루션 회사에서 관리자 웹과 문서 뷰어를 풀스택으로 개
 
 `FastAPI` `LangGraph` `Cohere Transcribe` `Whisper` `Gemini Live` `Qwen4 · FuriosaAI RNGD`
 
-🔗 [포트폴리오 자세히 보기](https://fdt15ss.github.io/portfolio/elders-library-portfolio/)
+🔗 [포트폴리오 자세히 보기](https://fdt15ss.github.io/portfolio/HF-PJ02-elders-library-portfolio/)
 
 #### 🏛️ 의정이슈레이더 (Council Issue Radar) — 국회도서관 2026 DATA·AI 분석 경진대회 출품작
 2024–2025년 전국 17개 광역의회 회의록을 분석해, 정책 이슈가 어느 의회에서 처음 나왔고 다른 의회로 어떻게 이어졌는지 시간순으로 보여주고 다음 달 논의량을 예측하는 시스템입니다. 회의록은 외부 AI API로 보내지 않고 **모든 모델을 로컬에서 실행**합니다.
@@ -63,7 +63,7 @@ OCR 솔루션 회사에서 관리자 웹과 문서 뷰어를 풀스택으로 개
 
 `PostgreSQL + pgvector` `BM25 · RRF` `BGE Reranker` `Poisson Regression` `Ollama` `FastAPI`
 
-🔗 [포트폴리오 자세히 보기](https://fdt15ss.github.io/portfolio/%EC%9D%98%EC%A0%95%EC%9D%B4%EC%8A%88%EB%A0%88%EC%9D%B4%EB%8D%94_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html)
+🔗 [포트폴리오 자세히 보기](https://fdt15ss.github.io/portfolio/HF-PJ01-council-issue-radar-portfolio/index.html)
 
 #### 🐾 Pet Log (펫로그) — AI Agent 반려동물 케어 · 4인 팀
 말하듯 남긴 기록을 AI가 항목별로 정리하고, 주의 안내·일정 알림·맞춤 상품 추천·동물병원 찾기까지 보호자의 다음 행동으로 이어주는 서비스입니다. **백엔드 · AI Agent · 외부 API 연동** 담당.
@@ -74,7 +74,7 @@ OCR 솔루션 회사에서 관리자 웹과 문서 뷰어를 풀스택으로 개
 
 `Next.js 16` `FastAPI` `LangGraph` `SQLite` `ChromaDB` `Ollama`
 
-🔗 [포트폴리오 자세히 보기](https://fdt15ss.github.io/portfolio/Pet_Log_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html)
+🔗 [포트폴리오 자세히 보기](https://fdt15ss.github.io/portfolio/WP-PJ04-pet-log-portfolio/index.html)
 
 ---
 
@@ -82,8 +82,8 @@ OCR 솔루션 회사에서 관리자 웹과 문서 뷰어를 풀스택으로 개
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [**OCR Agent 관리자 웹 UI 개선**](https://fdt15ss.github.io/portfolio/OCR_Agent_%EC%9B%B9_UI_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html)<br>풀스택 · 약 10개월 · 2021 금융권 납품 | 조회만 되던 관리자 화면을 서버 모니터링·통계·SSO·장애 알림·계정 보안을 갖춘 다중 서버 관리 도구로 확장. 외부 업체 4명 요구사항·스토리보드 작성 | Node.js, Express, Nuxt.js, MariaDB, PM2 |
-| [**OCR 뷰어 웹 전환 · 결과 검수 화면**](https://fdt15ss.github.io/portfolio/OCR_%EB%B7%B0%EC%96%B4_%EC%9B%B9_UI_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html)<br>웹 파트 단독 · 약 4개월 · WAS 배포 | C# 데스크톱 뷰어를 Vue.js 웹으로 전환. 회전 좌표 재계산·Ray casting으로 이미지 ↔ 결과값 양방향 이동, IE11 대응, Spring Boot 중계 서버 | Vue.js 2, Canvas, PDF.js, Spring Boot |
+| [**OCR Agent 관리자 웹 UI 개선**](https://fdt15ss.github.io/portfolio/SS-PJ01-ocr-agent-web-ui-portfolio/index.html)<br>풀스택 · 약 10개월 · 2021 금융권 납품 | 조회만 되던 관리자 화면을 서버 모니터링·통계·SSO·장애 알림·계정 보안을 갖춘 다중 서버 관리 도구로 확장. 외부 업체 4명 요구사항·스토리보드 작성 | Node.js, Express, Nuxt.js, MariaDB, PM2 |
+| [**OCR 뷰어 웹 전환 · 결과 검수 화면**](https://fdt15ss.github.io/portfolio/SS-PJ02-ocr-viewer-web-ui-portfolio/index.html)<br>웹 파트 단독 · 약 4개월 · WAS 배포 | C# 데스크톱 뷰어를 Vue.js 웹으로 전환. 회전 좌표 재계산·Ray casting으로 이미지 ↔ 결과값 양방향 이동, IE11 대응, Spring Boot 중계 서버 | Vue.js 2, Canvas, PDF.js, Spring Boot |
 
 ---
 
@@ -91,11 +91,11 @@ OCR 솔루션 회사에서 관리자 웹과 문서 뷰어를 풀스택으로 개
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [**FuriosaAI RNGD NPU 모델 포팅**](https://fdt15ss.github.io/portfolio/NPU_%EB%AA%A8%EB%8D%B8_%ED%8F%AC%ED%8C%85_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html) · 개인 | 공식 지원 목록에 없는 Qwen LLM과 YOLO 계열 비전 모델을 RNGD 카드 1~2장에서 실행. FP8 양자화, 커널 버그와 2칩 NaN 원인 수정, CPU 기준값과 토큰 단위 대조. Qwen3.5-9B 91 tok/s, YOLO26n 810 FPS(CPU 대비 38배) | furiosa-llm, Block FP8, 텐서 병렬(TP2), YOLO26 · D-FINE |
-| [**QuestForge Agent**](https://fdt15ss.github.io/portfolio/QuestForge_Agent_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html) · 개인 | 게임 상태를 보고 퀘스트를 만드는 AI Agent. 수량·보상은 서버 규칙이, 문장은 LLM이 담당. 처리 경로 추적 화면 | LangGraph, FastAPI WebSocket, React 19, pytest 244 · Vitest 36 |
-| [**Style.ai**](https://fdt15ss.github.io/portfolio/Style_AI_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html) · 3인 · 17일 | 사진으로 퍼스널 컬러(12톤)·체형 분석 후 상품 6,096건 중 코디 3세트 + 가상 피팅. A4 화이트밸런스 보정·퍼스널 컬러 분석 직접 구현, FastAPI 통합 | MediaPipe, K-Means · LAB, SigLIP · FAISS, GPT-4o |
-| [**지능형 민원처리 시스템**](https://fdt15ss.github.io/portfolio/%EC%A7%80%EB%8A%A5%ED%98%95_%EB%AF%BC%EC%9B%90%EC%B2%98%EB%A6%AC_%EC%8B%9C%EC%8A%A4%ED%85%9C_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html) · 4인 | 민원 문장으로 기관·부서·필요 서류(192개 라벨) 추천. ConvNeXt-Small 기반 전입신고서 14칸 기입 판별 모델 학습과 Grad-CAM++ 분석 담당 ([발표 자료](https://docs.google.com/presentation/d/1IGFG29ZNeSHyzhLgli-7Fsw569P_K6iv/edit?usp=sharing&ouid=110670168050652598032&rtpof=true&sd=true)) | PyTorch, ConvNeXt-Small, KLUE RoBERTa, Optuna |
-| [**디지털 샤머니즘 데이터 분석**](https://fdt15ss.github.io/portfolio/%EB%94%94%EC%A7%80%ED%84%B8_%EC%83%A4%EB%A8%B8%EB%8B%88%EC%A6%98_%EB%8D%B0%EC%9D%B4%ED%84%B0_%EB%B6%84%EC%84%9D_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.html) · 4인 | 검색 트렌드 60개월·운세 앱 리뷰 6,925건·커뮤니티 글 분석. 데이터 수집·정제와 EDA 담당 | Selenium, KoNLPy, Apriori, NetworkX |
+| [**FuriosaAI RNGD NPU 모델 포팅**](https://fdt15ss.github.io/portfolio/HF-PJP01-npu-model-porting-portfolio/index.html) · 개인 | 공식 지원 목록에 없는 Qwen LLM과 YOLO 계열 비전 모델을 RNGD 카드 1~2장에서 실행. FP8 양자화, 커널 버그와 2칩 NaN 원인 수정, CPU 기준값과 토큰 단위 대조. Qwen3.5-9B 91 tok/s, YOLO26n 810 FPS(CPU 대비 38배) | furiosa-llm, Block FP8, 텐서 병렬(TP2), YOLO26 · D-FINE |
+| [**QuestForge Agent**](https://fdt15ss.github.io/portfolio/WP-PJP01-questforge-agent-portfolio/index.html) · 개인 | 게임 상태를 보고 퀘스트를 만드는 AI Agent. 수량·보상은 서버 규칙이, 문장은 LLM이 담당. 처리 경로 추적 화면 | LangGraph, FastAPI WebSocket, React 19, pytest 244 · Vitest 36 |
+| [**Style.ai**](https://fdt15ss.github.io/portfolio/WP-PJ03-style-ai-portfolio/index.html) · 3인 · 17일 | 사진으로 퍼스널 컬러(12톤)·체형 분석 후 상품 6,096건 중 코디 3세트 + 가상 피팅. A4 화이트밸런스 보정·퍼스널 컬러 분석 직접 구현, FastAPI 통합 | MediaPipe, K-Means · LAB, SigLIP · FAISS, GPT-4o |
+| [**지능형 민원처리 시스템**](https://fdt15ss.github.io/portfolio/WP-PJ02-intelligent-civil-complaint-system-portfolio/index.html) · 4인 | 민원 문장으로 기관·부서·필요 서류(192개 라벨) 추천. ConvNeXt-Small 기반 전입신고서 14칸 기입 판별 모델 학습과 Grad-CAM++ 분석 담당 ([발표 자료](https://docs.google.com/presentation/d/1IGFG29ZNeSHyzhLgli-7Fsw569P_K6iv/edit?usp=sharing&ouid=110670168050652598032&rtpof=true&sd=true)) | PyTorch, ConvNeXt-Small, KLUE RoBERTa, Optuna |
+| [**디지털 샤머니즘 데이터 분석**](https://fdt15ss.github.io/portfolio/WP-PJ01-digital-shamanism-data-analysis-portfolio/index.html) · 4인 | 검색 트렌드 60개월·운세 앱 리뷰 6,925건·커뮤니티 글 분석. 데이터 수집·정제와 EDA 담당 | Selenium, KoNLPy, Apriori, NetworkX |
 | [**얼굴 동일인 · 성별 판별 시스템**](https://speckled-bite-094.notion.site/S6-Project-2-fd8f54ba48794cccaccff8cadc2f8d80) | 얼굴 이미지 동일인 여부 판별 및 성별 분류. 전처리·학습·추론 파이프라인 직접 설계 | PyTorch, VGG-Face |
 
 ---
