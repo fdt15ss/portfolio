@@ -6,6 +6,8 @@ OCR 솔루션 회사에서 관리자 웹과 문서 뷰어를 풀스택으로 개
 
 🔗 **통합 포트폴리오 → https://fdt15ss.github.io/portfolio/**
 
+📑 **LLM · 딥러닝 PPT 포트폴리오 → [Google Slides에서 보기](https://docs.google.com/presentation/d/1848Mvk-RyIZUtXQiMGwFqi_XsdpPViEn/edit?usp=sharing&rtpof=true&sd=true)**
+
 #### 🧘 Core Competency
 - 약간의 완벽주의자 경향으로 UI/UX를 고려하여 눈에 잘 띄지 않는 버그에 대해서도 고민하면서 개발함
 - 몰입 능력이 뛰어나서 시간 가는 줄 모르고 개발함. 한번에 프로젝트를 완성은 못해도 모듈 기능 하나 함수라도 완성을 해야 직성이 풀리는 성향
